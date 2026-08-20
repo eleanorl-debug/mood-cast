@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-emotion="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mood Cast — pick a feeling, meet your character</title>
+    <meta
+      name="description"
+      content="Pick an emotion and meet a famous fictional character who embodies it."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AD%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="glow" aria-hidden="true"></div>
+
+    <main class="shell">
+      <header class="masthead">
+        <p class="kicker">🎭 Mood Cast</p>
+        <h1>How are you feeling?</h1>
+        <p class="sub">
+          Pick an emotion and meet a fictional character who has been there too.
+        </p>
+      </header>
+
+      <section aria-labelledby="picker-heading">
+        <h2 id="picker-heading" class="sr-only">Choose an emotion</h2>
+        <div class="emotions" id="emotions" role="group" aria-label="Emotions"></div>
+      </section>
+
+      <section class="stage" id="stage" aria-live="polite" aria-atomic="true">
+        <div class="empty" id="empty">
+          <span class="empty-mark" aria-hidden="true">🎭</span>
+          <p>Choose a feeling above to meet your character.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span id="count"></span>
+      <span class="dot" aria-hidden="true">•</span>
+      <span
+        >Character names and works belong to their respective creators;
+        descriptions are original.</span
+      >
+    </footer>
+
+    <script src="./characters.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
